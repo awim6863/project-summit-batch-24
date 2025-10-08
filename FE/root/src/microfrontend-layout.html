@@ -1,0 +1,49 @@
+<single-spa-router>
+  <!--
+
+    This is the single-spa Layout Definition for your microfrontends.
+    See https://single-spa.js.org/docs/layout-definition/ for more information.
+
+  -->
+
+  <!-- Example layouts you might find helpful:
+
+  <nav>
+    <application name="@org/navbar"></application>
+  </nav>
+  <route path="settings">
+    <application name="@org/settings"></application>
+  </route>
+
+  -->
+
+  <main>
+    <route default>
+      <application name="@TasteLink/sign-in"></application>
+    </route>
+
+    <route path="/catelog">
+      <application name="@TasteLink/NavBar"></application>
+      <application name="@TasteLink/catelog"></application>
+      <application name="@TasteLink/footer"></application>
+    </route>
+
+    <route path="/supplier">
+      <application name="@TasteLink/NavBar"></application>
+      <application name="@TasteLink/supplier"></application>
+      <application name="@TasteLink/footer"></application>
+    </route>
+
+    <route path="/datasteward">
+      <application name="@TasteLink/NavBar"></application>
+      <application name="@TasteLink/datasteward"></application>
+      <application name="@TasteLink/footer"></application>
+    </route>
+
+    <route path="cart">
+      <application name="@TasteLink/NavBar"></application>
+      <application name="@TasteLink/cart"></application>
+      <application name="@TasteLink/footer"></application>
+    </route>
+  </main>
+</single-spa-router>

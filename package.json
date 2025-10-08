@@ -1,0 +1,24 @@
+{
+  "name": "project-summit",
+  "version": "1.0.0",
+  "scripts": {
+    "start:fe-nav": "cd ./FE/NavBar && npm run start:standalone",
+    "start:fe-signin": "cd ./FE/sign-in && npm run start:standalone",
+    "start:fe-catelog": "cd ./FE/catelog && npm run start:standalone",
+    "start:fe-supplier": "cd ./FE/supplier && npm run start:standalone",
+    "start:fe-shared": "cd ./FE/shared && npm run start:standalone",
+    "start:fe-cart": "cd ./FE/cart && npm run start:standalone",
+    "start:fe-datasteward": "cd ./FE/datasteward && npm run start:standalone",
+    "start:fe-footer": "cd ./FE/footer && npm run start:standalone",
+    "start:fe-root": "cd ./FE/root && npm start",
+    "start:fe": "node ./node_modules/concurrently/dist/bin/concurrently.js \"npm run start:fe-nav\" \"npm run start:fe-signin\" \"npm run start:fe-catelog\" \"npm run start:fe-supplier\" \"npm run start:fe-shared\" \"npm run start:fe-root\" \"npm run start:fe-cart\" \"npm run start:fe-datasteward\" \"npm run start:fe-footer\"",
+    "start:bff": "wsl bash -c \"cd '/mnt/c/Users/awim6863/OneDrive - Sysco Corporation/Desktop/Project Summit 2/project-summit-batch-24/BFF' && npm run start:development; exec bash\"",
+    "start:user-api": "wsl bash -c \"cd '/mnt/c/Users/awim6863/OneDrive - Sysco Corporation/Desktop/Project Summit 2/project-summit-batch-24/Microservices/user_api' && mvn spring-boot:run; exec bash\"",
+    "start:cart-api": "wsl bash -c \"cd '/mnt/c/Users/awim6863/OneDrive - Sysco Corporation/Desktop/Project Summit 2/project-summit-batch-24/Microservices/cart_api' && mvn spring-boot:run; exec bash\"",
+    "start:product-api": "wsl bash -c \"cd '/mnt/c/Users/awim6863/OneDrive - Sysco Corporation/Desktop/Project Summit 2/project-summit-batch-24/Microservices/product_api' && mvn spring-boot:run; exec bash\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "npm-run-all": "^4.1.5"
+  }
+}
