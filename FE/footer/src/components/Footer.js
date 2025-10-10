@@ -22,7 +22,7 @@ const Footer = () => {
         bgcolor: "primary.main",
         color: "primary.contrastText",
         py: { xs: 4, md: 6 },
-        mt: 6,
+        pt: 6,
       }}
     >
       <Container maxWidth="lg">
